@@ -154,19 +154,28 @@
     \resumeCompactHeading
         {IDX Exchange}{Data Science Intern}{Remote}{Jun 2026 - Aug 2026}
         \resumeItemListStart
-            \resumeItem{Developed a machine learning model that predicts California home sale prices, typically within 8.6\% of the actual price, using 71K single-family sales cleaned from 143K raw records.}
-            \resumeItem{Benchmarked four model types and selected a tuned XGBoost (R\textsuperscript{2} of 0.88), finding that deeper trees improved accuracy more than a lower learning rate.}
-            \resumeItem{Resolved a data leakage bug that had invalidated early results, and nearly halved a simpler model's error (from 29\% to 15\%) by engineering a school district feature.}
-            \resumeItem{Found weak spots by price band: luxury homes (13\% error vs. 6.5\% mid-priced) and low-sales towns.}
+            \resumeItem{Built an XGBoost model predicting California home prices at 8.64\% median error from 71K cleaned sales.}
+            \resumeItem{Compared four model types on a time-based split and selected a tuned XGBoost with an R\textsuperscript{2} of 0.88.}
+            \resumeItem{Fixed data leakage from outlier thresholds computed before the split, cutting Linear Regression MAPE from 47.75\% to 37.86\%.}
+            \resumeItem{Cut Linear Regression median error from 29.27\% to 14.58\% with a target-encoded school district feature.}
         \resumeItemListEnd
 
     \resumeCompactHeading
         {Guang Labs}{Engineering Intern}{Remote}{May 2026 - Aug 2026}
         \resumeItemListStart
-             \resumeItem{Engineered a service for an AI video startup that sorts images and videos into 6 content types using Gemini, retrying uncertain long-video results up to 10 times.}
-             \resumeItem{Stored each label, confidence score, and reasoning in a PostgreSQL table so the team can audit every result.}
-             \resumeItem{Validated the service end to end with real video clips after code review, and expanded the automated test suite from 38 to 86 tests using Pydantic schemas and a deterministic fake provider.}
-             \resumeItem{Developed an in-app notification bell with 6 notification types that alerts users when their video finishes processing or fails.}
+            \resumeItem{Engineered an asynchronous FastAPI service, merged to main, that classifies images and videos into 6 content types using Gemini.}
+            \resumeItem{Designed a trust check that flags low-confidence results and resamples long videos up to 10 attempts.}
+            \resumeItem{Expanded automated tests from 38 to 86 and covered 4 media sources after code review, using Pydantic schemas and a fake provider.}
+            \resumeItem{Built in-app notifications across PostgreSQL, FastAPI, and React, covering 6 types and blocking duplicates.}
+        \resumeItemListEnd
+
+    \resumeCompactHeading
+        {Fung Fellowship}{Fung Fellow, Health + Innovation}{Berkeley, CA}{Aug 2026 - Present}
+        \resumeItemListStart
+            \resumeItem{Building Next Step with 2 other students, partnered with The After Collective, a nonprofit, to help wildfire survivors with insurance.}
+            \resumeItem{Led 6 interviews and 4 prototype sessions (survivors, a broker, a trial lawyer) and built in their feedback.}
+            \resumeItem{Own the technical work: website, backend, GitHub repo, Cloudflare hosting, and a 443-check test suite.}
+            \resumeItem{Serve as a DRI, keeping work moving and documenting progress for instructors, TAs, and our partner.}
         \resumeItemListEnd
 
     \resumeCompactHeading
@@ -185,25 +194,18 @@
         \resumeProjectHeading
             {\textbf{SightLine} $|$ \emph{Python, PyTorch, OpenCV, OpenCLIP} \hfill \href{https://github.com/vdkarthikeya/sightline-ml-public}{\uline{GitHub}}}
         \resumeItemListStart
-            \resumeItem{Building the ML pipeline for an Open Projects app that turns smart-glasses footage into a 60-second recap.}
-            \resumeItem{Built a CLIP ViT-B/32 embedding stage in PyTorch and OpenCV, about 0.4 seconds per clip on a CPU.}
-            \resumeItem{Built a scoring stage blending CLIP prompts, novelty and sharpness, with MMR to pick a varied recap.}
+            \resumeItem{On the ML team for SightLine, a project in the Open Projects club that turns smart-glasses footage into a 60-second recap.}
+            \resumeItem{Built and merged a CLIP ViT-B/32 embedding stage in PyTorch and OpenCV, 0.4 seconds per clip on CPU.}
+            \resumeItem{Built a scoring stage blending CLIP prompts, novelty, and sharpness, with MMR to pick a varied recap.}
         \resumeItemListEnd
         \vspace{2pt}
 
         \resumeProjectHeading
-            {\textbf{Movie Genre Classification} $|$ \emph{Python, PyTorch, scikit-learn, XGBoost, LightGBM} \hfill \href{https://github.com/vdkarthikeya/movie-genre-classification-nlp}{\uline{GitHub}}}
+            {\textbf{Movie Genre Classification} $|$ \emph{Python, SentenceTransformers, scikit-learn, XGBoost} \hfill \href{https://github.com/vdkarthikeya/movie-genre-classification-nlp}{\uline{GitHub}}}
         \resumeItemListStart
-            \resumeItem{Built a multi-label NLP model that predicts a movie's genres from its title, tagline, and plot, using MiniLM, MPNet, and e5-large-v2 text embeddings on 42K+ MovieLens and TMDB films.}
-            \resumeItem{Compared Logistic Regression, XGBoost, and LightGBM: Logistic Regression won and trained about 12$\times$ faster than XGBoost; dropping rare genres and tuning the threshold raised Macro F1 from 0.48 to 0.66.}
-        \resumeItemListEnd
-        \vspace{2pt}
-
-        \resumeProjectHeading
-            {\textbf{Next Step} $|$ \emph{JavaScript, Cloudflare Workers AI, Llama} \hfill \href{https://github.com/nextstep-wildfire/next-step}{\uline{GitHub}}}
-        \resumeItemListStart
-            \resumeItem{Built a free Fung Fellowship site that helps California wildfire survivors deal with the aftermath, including writing insurer letters in English, Spanish, and Chinese.}
-            \resumeItem{Grounded a hosted Llama model on Cloudflare Workers AI in 15 numbered source notes, streamed its replies, and cut the prompt 30\% on 30 test questions by sending only matching notes; 129 browser checks cover it.}
+            \resumeItem{Worked with 4 other students in a Data Science Society DeCal to predict genres for 42K+ films, from ideation to final presentation.}
+            \resumeItem{Helped test MiniLM, MPNet, and e5-large-v2 embeddings; the team's final model scored 0.66 Macro F1 on 14 genres.}
+            \resumeItem{Compared classifiers as a team; Logistic Regression won and trained about 12$\times$ faster than XGBoost.}
         \resumeItemListEnd
 
     \resumeSubHeadingListEnd
@@ -214,9 +216,9 @@
  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt]
     \small{\item{
      \textbf{Languages}{: Python, SQL, Java, JavaScript, TypeScript} \\[2pt]
-     \textbf{Machine Learning}{: PyTorch, CLIP (OpenCLIP), scikit-learn, XGBoost, LightGBM, SentenceTransformers, Llama} \\[2pt]
-     \textbf{Data}{: pandas, NumPy, GeoPandas, OpenCV, Matplotlib, PostgreSQL (query plans, indexing), MongoDB, Jupyter} \\[2pt]
-     \textbf{Engineering}{: FastAPI, React, Cloudflare Workers AI, Claude API, Gemini API, Pydantic, AWS S3, pytest, Git}
+     \textbf{Machine Learning}{: PyTorch, OpenCLIP, scikit-learn, XGBoost, LightGBM, SentenceTransformers, Embeddings} \\[2pt]
+     \textbf{Data}{: pandas, NumPy, GeoPandas, OpenCV, Feature Engineering, PostgreSQL (query plans, indexing), Jupyter} \\[2pt]
+     \textbf{Engineering}{: FastAPI, REST APIs, React, Pydantic, Gemini API, Claude API, AWS S3, pytest, Git}
     }}
  \end{itemize}
  \vspace{-15pt}

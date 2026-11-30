@@ -4,7 +4,9 @@ Every resume wording change in this repo must pass this gate before it is commit
 
 Do **not** commit or send until all four steps pass. Run them in **one chat**, in order, for **one job** at a time. A new role means a new run.
 
-Adapted from [Sabrina Ramonov’s 4-prompt chain](https://substack.com/@sabrinaramonov/note/c-241937172). Honesty, Master Doc evidence, and layout rules below are this project’s.
+Also follow these rules when **drafting** a resume, not only when editing one.
+
+Adapted from [Sabrina Ramonov’s 4-prompt chain](https://substack.com/@sabrinaramonov/note/c-241937172) and [Jai Arora Vuyyuru’s 3-prompt reel](https://www.facebook.com/reel/3401630253350773) (see [Reel reference](#reel-reference-jai-arora-vuyyuru)). Honesty, Master Doc evidence, and layout rules below are this project’s.
 
 Session entrypoint for Cursor / Claude Code: [`CLAUDE.md`](CLAUDE.md) (always loaded). On-demand skill: [`.claude/skills/resume-qa/SKILL.md`](.claude/skills/resume-qa/SKILL.md).
 
@@ -57,6 +59,8 @@ These override any model suggestion from the prompts below.
 8. **Evidence for rewrites.** Any new or rewritten bullet must be supportable by verbatim Master Doc quotes (same bar as Resume Tailor).
 9. **Layout.** One full page. Single column. Plain hyphen dates. Section order Education → Experience → Projects → Technical Skills. Degree line stays `B.A. in Data Science and Applied Mathematics`. Slot-only edits in LaTeX (never regenerate the `.tex` shell).
 10. **Nothing you cannot defend** in a live conversation goes on the resume.
+11. **Must not read as reverse-engineered from the JD.** Use the job's terms in real context; do not mirror its priority list bullet by bullet. Ground claims with Master Doc specifics (scope, tools, team size, dates). Never alter a real number to make it look less round.
+12. **Right context before wording.** For each entry check team or solo, club or project or company, partner or employer, and current status. If unsure, check the project folder, Drive and repo, or ask. The user's newest statement wins and goes into `master_doc.md` first.
 
 ## Inputs (every run)
 
@@ -86,6 +90,9 @@ Fact source: Master Doc / notes I provide. Never invent experience. If something
    - Fixable now: I likely did this, but it is not written (ask me one clarifying question per item before treating it as real)
    - True gap: Master Doc does not support it — leave it off the resume
 4. List the three resume lines doing the least work for this role, quoted exactly, with one sentence each on why.
+5. Act as a senior recruiter at this exact company: give a baseline match score out of 100 (diagnostic only; the pass score is Step 3).
+6. List the top five missing keywords, each marked Fixable or True gap.
+7. List the three red flags a hiring manager would spot in under 10 seconds. Include: reads as copied from the JD, metrics that map too neatly onto it, claims with no concrete detail.
 
 Job description:
 [PASTE]
@@ -118,6 +125,8 @@ Rewrite rules:
 - XYZ: Accomplished [X] as measured by [Y] by doing [Z], as natural English
 - Each bullet under 20 words when possible, metric-driven, high impact
 - Plain text only: no bold, no em/en dashes, no filler verbs
+- Work in the fixable Step 1 keywords naturally, inside bullets that show the work, not as a bolted-on skills list
+- Remove each Step 1 red flag using Master Doc facts only; if a flag cannot be fixed honestly, say so
 - If a number is missing, ask or use a concrete scope outcome and mark [no metric yet] — never invent
 
 Output:
@@ -176,7 +185,7 @@ If below 80%: return to Step 2 with the score feedback, then re-score. Do not pr
 
 ## Step 4 — 10-second hiring-manager skim
 
-**Pass condition:** Interview = **yes** (or yes-with-one-fix already applied). Biggest doubt has a concrete, honest fix. If interview = no, return to Step 2.
+**Pass condition:** Interview = **yes** (or yes-with-one-fix already applied). No Step 1 red flag remains and no section would be skipped without a fix or a documented reason. Any rewrite from this step still meets the Step 2 rules. Biggest doubt has a concrete, honest fix. If interview = no, return to Step 2.
 
 ### Prompt
 
@@ -187,6 +196,8 @@ Same chat. Act as the hiring manager for this exact role. You skim resumes for a
 2. What is your biggest doubt after 10 seconds?
 3. How do I fix that doubt using only experience supported by my Master Doc? Give the exact bullet or skills change.
 4. What do you remember after the skim? Does it match this role?
+5. Now act as an ATS filter, then as a hiring manager reading 200 resumes in one sitting. Which sections would each skip, and why? Give Master Doc-supported rewrites that would make them stop and read.
+6. Is any Step 1 red flag still visible?
 
 Be blunt. Do not soften a no.
 ```
@@ -216,6 +227,26 @@ Complete in order before `git commit` / send:
 [ ] pytest green
 [ ] Tailored PDF reviewed; ready to send
 ```
+
+## Reel reference (Jai Arora Vuyyuru)
+
+Source: [Facebook reel](https://www.facebook.com/reel/3401630253350773), 65 seconds, read from burned-in captions and on-screen text on 2026-11-29. Audio was not transcribed; the DM prompts were not obtained. Summarized, not verbatim.
+
+| Reel step | What it says | Where it lives here |
+|---|---|---|
+| Setup | Upload the resume and job description to Claude; stay in the same chat for later prompts | Inputs |
+| Prompt 1 | Senior recruiter at that exact company: match score out of 100, top five missing keywords, red flags visible in under 10 seconds (on screen: three) | Step 1, items 5-7 |
+| Prompt 2 | Rewrite the experience section with those keywords worked in naturally, red flags removed, XYZ format | Step 2 |
+| Prompt 3 | ATS filter plus hiring manager reading 200 resumes: find skipped sections, rewrite them to hold attention | Step 4, items 5-6 |
+| Bonus | Have Claude Cowork go to LinkedIn and apply to 10 best-chance jobs, customizing each application | Not adopted |
+
+The reel's sample output scored a resume 92/100 and still flagged it: the current title and employer matched the posting, its round metrics matched the JD's priorities too neatly, and it lacked grounding detail. Lesson: **a high keyword score does not mean credible.**
+
+Limits:
+
+- The reel claims four interviews in 24 hours and a near "unrejectable" resume. Both are unverified; do not repeat them as fact.
+- Its sample output suggests varying metric specificity and swapping company or title framing. Non-negotiables 1-2 win: real names, titles, and numbers only.
+- Bulk auto-apply is out: it skips the one-job-per-run gate and submits without review. The user reviews and submits each application.
 
 ## How this relates to Resume Tailor
 

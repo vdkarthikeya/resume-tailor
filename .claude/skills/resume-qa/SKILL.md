@@ -1,6 +1,6 @@
 ---
 name: resume-qa
-description: Run the mandatory 4-step resume QA gate (map company language, XYZ rewrite, score to 80%+, 10-second hiring-manager skim) before any resume wording change is committed or sent. Use when editing resumes/*.tex, bank bullets, reviewing a tailored PDF, or when the user asks to update or revamp resume content.
+description: Run the mandatory 4-step resume QA gate (map company language, XYZ rewrite, score to 80%+, 10-second hiring-manager skim) before any resume wording change is committed or sent. Use when drafting or tailoring a resume, editing resumes/*.tex, bank bullets, reviewing a tailored PDF, or when the user asks to update or revamp resume content.
 ---
 
 # Resume QA skill
@@ -17,4 +17,5 @@ description: Run the mandatory 4-step resume QA gate (map company language, XYZ 
 
 - Target bases: **SWE** + one **ML/DS** track; do not add PM content.
 - XYZ, under ~20 words, company language only when earned.
+- Report baseline score, top five missing keywords, and three 10-second red flags before rewriting; finish with the ATS + 200-resume skip test.
 - Nothing goes on a resume the user cannot defend live.

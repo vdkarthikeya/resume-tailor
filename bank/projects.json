@@ -86,22 +86,22 @@
     "bullets": [
       {
         "id": "movie_genre_1",
-        "markup": "Built a multi-label NLP model that predicts a movie's genres from its title, tagline, and plot, using MiniLM, MPNet, and e5-large-v2 text embeddings on 42K+ MovieLens and TMDB films.",
+        "markup": "Worked with 4 other students in a Data Science Society DeCal to predict genres for 42K+ films, from ideation to final presentation.",
         "from_resume": "ml"
       },
       {
         "id": "movie_genre_2",
-        "markup": "Compared Logistic Regression, XGBoost, and LightGBM: Logistic Regression won and trained about 12× faster than XGBoost; dropping rare genres and tuning the threshold raised Macro F1 from 0.48 to 0.66.",
+        "markup": "Helped test MiniLM, MPNet, and e5-large-v2 embeddings; the team's final model reached 0.66 Macro F1 across 14 genres.",
         "from_resume": "ml"
       },
       {
         "id": "movie_genre_3",
-        "markup": "Embedded each film's text with MiniLM, MPNet, and e5-large-v2 and found the largest model (e5-large-v2) gave the best genre predictions.",
+        "markup": "Helped test MiniLM, MPNet, and e5-large-v2 text embeddings as a team; the largest model (e5-large-v2) gave the best genre predictions.",
         "from_resume": "ml"
       },
       {
         "id": "movie_genre_4",
-        "markup": "Compared Logistic Regression, XGBoost, and LightGBM on text embeddings; the simpler Logistic Regression won and trained about 12× faster.",
+        "markup": "Compared Logistic Regression, XGBoost, and LightGBM as a team; Logistic Regression won and trained about 12× faster than XGBoost.",
         "from_resume": "ds"
       }
     ]
@@ -195,12 +195,12 @@
     "bullets": [
       {
         "id": "sightline_1",
-        "markup": "Building the ML pipeline for an Open Projects app that turns smart-glasses footage into a 60-second recap.",
+        "markup": "On the ML team for SightLine, a project in the Open Projects club that turns smart-glasses footage into a 60-second recap.",
         "from_resume": "ml"
       },
       {
         "id": "sightline_2",
-        "markup": "Built a CLIP ViT-B/32 embedding stage in PyTorch and OpenCV, about 0.4 seconds per clip on a CPU.",
+        "markup": "Built and merged a CLIP ViT-B/32 embedding stage in PyTorch and OpenCV, 0.4 seconds per clip on CPU.",
         "from_resume": "ml"
       },
       {
@@ -210,7 +210,7 @@
       },
       {
         "id": "sightline_4",
-        "markup": "Building the ML pipeline for an app that turns a day of Meta Ray-Ban smart glasses footage into a 60-second highlight video, splitting footage into clips and using audio and visual models to pick the best moments.",
+        "markup": "On the ML team for SightLine, an Open Projects club project that turns a day of Meta Ray-Ban smart glasses footage into a 60-second highlight video by ranking clips.",
         "from_resume": "swe"
       },
       {
@@ -220,7 +220,7 @@
       },
       {
         "id": "sightline_6",
-        "markup": "Writing the clip embedding stage in Python: samples evenly spaced frames per clip with OpenCV, encodes them with a pretrained CLIP ViT-B/32 model in PyTorch, then averages and L2-normalizes them into one vector per clip.",
+        "markup": "Built the clip embedding stage in Python: samples evenly spaced frames per clip with OpenCV, encodes them with a pretrained CLIP ViT-B/32 model in PyTorch, then averages and L2-normalizes them into one vector per clip.",
         "from_resume": "ml"
       },
       {
@@ -554,17 +554,17 @@
     "bullets": [
       {
         "id": "next_step_1",
-        "markup": "Built a free site in about 3,400 lines of plain JavaScript for the Fung Fellowship that helps wildfire survivors write one clear insurer letter in 3 languages (English, Spanish, Chinese).",
+        "markup": "Built Next Step with 2 other Fung Fellowship students: a chat beside a live letter that helps California wildfire survivors write to their insurer.",
         "from_resume": "swe"
       },
       {
         "id": "next_step_2",
-        "markup": "Grounded a hosted Llama model on Cloudflare Workers AI in 15 numbered source notes, streamed its replies, and cut the prompt 30% on 30 test questions by sending only matching notes; 129 browser checks cover it.",
+        "markup": "Grounded a hosted Llama model on Cloudflare Workers AI in cited source notes, with server checks that strip invalid citations; 443 browser checks cover it.",
         "from_resume": "swe"
       },
       {
         "id": "next_step_3",
-        "markup": "Built a site for the Fung Fellowship that helps survivors write one clear insurance letter, grounded in 15 cited sources.",
+        "markup": "Built a prototype with 2 other Fung Fellowship students that helps wildfire survivors write to their insurer, using cited sources.",
         "from_resume": "pm"
       }
     ]
