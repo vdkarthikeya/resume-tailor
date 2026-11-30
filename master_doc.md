@@ -12,9 +12,9 @@ This is the full-detail record behind my resumes and website. Those stay short; 
 | IDX Exchange, Data Science Intern (Jun to Aug 2026) | Built a California home-price model, median error 8.64% |
 | CS 61A Course Staff (UCS1), Jun to Aug 2026 | Taught 4 weekly exam-prep sections, held office hours, helped write exam questions |
 | CDSS 198 Reader and Tutor, Aug 2026 to present | Careers seminar feedback plus Transfer Seminar exam reviews |
-| Fung Fellow, Health + Innovation, Aug 2026 to present | Team mentored by The After Collective; built Next Step, a hosted guide for wildfire survivors' insurance claims |
+| Fung Fellow, Health + Innovation, Aug 2026 to present | One of 3 students partnered with The After Collective, a nonprofit; building Next Step, a prototype that helps wildfire survivors with insurance |
 | CSM Junior Mentor, Sep 2026 to present | Weekly Transfer Affinity section for CS 88 / DATA C88C |
-| SightLine, Fall 2026 (Open Projects, ML team) | ML pipeline for a smart-glasses daily recap app |
+| SightLine, Fall 2026 (a project in the Open Projects club; I am on its ML team) | ML pipeline for a smart-glasses daily recap app |
 | Projects | Next Step, Hindsight, Resume Tailor, SB 79 analysis, Movie Genres, Housing Bias, Spam Classifier, California Housing, Scheme Interpreter, Ngordnet, Build Your Own World |
 
 ## Education and coursework
@@ -84,6 +84,7 @@ XGBoost (400 trees, depth 8, learning rate 0.05, seed 42), 10 features, tested o
 
 - **Weeks 1 and 2, setup and exploration:** downloaded 7 to 8 months of CRMLS sold data over FTP; filtered to Residential / SingleFamilyResidence (143K+ raw rows to about 71K); missingness audit of 68 fields; picked core features (LivingArea, bedrooms, bathrooms, LotSizeSquareFeet, YearBuilt, latitude, longitude, CloseDate). Caught a variable typo (sf vs sfr) that had saved an unfiltered file.
 - **Week 3, preprocessing:** dropped high-missingness columns and zero or garbage rows, capped LotSize (99.9th percentile) and GarageSpaces, filled missing GarageSpaces with 0, dropped implausible prices, log1p target, first chronological split (59,316 train, 12,000 test).
+- **Model types compared (repo README, checked Nov 29, 2026):** four: Linear Regression, Decision Tree, Random Forest and XGBoost.
 - **Weeks 4 and 5, the leakage fix:** first Linear Regression had dollar R2 of -4,646.95. Cause: outlier thresholds were computed on train and test combined before the split. Fix: split first, compute every threshold on train only, freeze, then apply to test. Dollar R2 went to -0.38 and MAPE fell from 47.75% to 37.86%. Random Forest then became best (R2 dollar 0.854, MdAPE 8.77%).
 - **Week 6, rolling-origin shift and features:** moved the cutoff forward one month. Added bed_bath_ratio and property_age (negligible effect). Added school_district_encoded: spatial join of 937 CA school districts, overlap duplicates resolved by first match, about 34 train and 4 test properties marked Unknown, 5-fold out-of-fold target encoding on train and a frozen lookup on test. Linear Regression MdAPE went from 29.27% to 14.58%; Random Forest was roughly neutral.
 - **Week 7, XGBoost:** tested three configs against Random Forest (MdAPE 8.73%): v1 300 trees depth 6 lr 0.1 gave 9.01%; v2 600 trees depth 6 lr 0.05 gave 8.89%; v3 400 trees depth 8 lr 0.05 gave 8.64%. Depth mattered more than learning rate.
@@ -142,6 +143,16 @@ XGBoost (400 trees, depth 8, learning rate 0.05, seed 42), 10 features, tested o
 - Next Step is the prototype, listed as its own project below. I rebuilt its start screen around the letter after users did not find the reply helper on their own. On Nov 20, 2026 I also had chat replies set to stream and the prompt trimmed to the matching source notes (details in the Next Step entry).
 - Accuracy notes: no outcomes are claimed. The Bet 3 doc and the canonical doc still say "not built yet", which is stale (the prototype is live), so the repo is the safer source. A few people who help survivors have reviewed the prototype and given feedback; no professional has formally reviewed it. Say "mentorship from TAC", not "built for TAC" or "TAC's product".
 
+**Update Nov 29, 2026: corrected role (stated by me), with numbers from the team's Drive docs. This replaces older wording above where they disagree.**
+
+- Who we are: I am a student in the Fung Fellowship's Health + Innovation track, on a team of 3 students (Sabrina Shi, Peggy Pei-Yu Chao and me). We are partnered with The After Collective (TAC), a nonprofit helping wildfire survivors. We are building a prototype, Next Step, that helps survivors with insurance. We receive guidance from TAC, but the work is done by us. "Partnered with" is correct wording; the Nov 14 rule to say only "mentor" is dropped.
+- What the team did: held interviews and talked to survivors, insurers, adjusters and others, and iterated on the prototype from their feedback.
+- My role: leading interviews; handling the technical side of the prototype (building the website and backend, hosting, the GitHub repo); implementing and integrating feedback; serving as DRI, which means keeping the project moving; keeping the documentation that tells our course facilitators (professors, TAs) and the TAC team how we are progressing; and proactively sharing updates about my team in class.
+- Counts from my rows in the shipped log: Led 6 interviews (Oct 3 two, one of them teammate Sabrina about a house fire; Oct 12 Michael Edlen; Oct 16 Sohan Govindaraju; Nov 5 Megan Glasson, a commercial broker; Nov 6 Jessica Rogers, recovery group leader and survivor) and 4 prototype sessions (Derek, Jack, Sohan, and Philip Sanov, a policyholder trial lawyer). Teammates led the adjuster interviews, so say the team talked to adjusters, not that I led those.
+- DRI: I describe myself as DRI through the project. The shipped log names me for Weeks 5 to 9 and 11 and Sabrina for Weeks 3, 4 and 10, names nobody for 12 and 13, and the canonical doc lists both of us. Say "a DRI" and give no week count until I settle it.
+- The Oct 26 midpoint read-out was presented to Adrienne and Abhi of TAC by the team, including me (shipped log).
+- Bet 3 was closed Nov 25 as a win by team decision, 3 of 4 sessions on a relaxed standard. Not a resume claim. TAC handover and final presentation are Dec 8, 2026.
+
 ### CS 61A Undergraduate Course Staff (UCS1), Jun to Aug 2026
 
 - Course staff for Berkeley's intro CS course in Python, SQL, and Scheme.
@@ -189,6 +200,8 @@ Stack: Claude, FastAPI (Python), React, TypeScript, Vite, Supabase, Apify, Facto
 
 ### Next Step (Fung Fellowship prototype, Nov 2026, team project)
 
+**Current state, checked Nov 29, 2026 (repo README, main branch, running log). It replaces older numbers and design notes below.** Rebuilt Nov 26, 2026 as the Desk: a chat beside a live letter, plus a call sheet, a visit sheet, a Record page, dark mode, PDF download and a landing page. Screens are in English and Spanish; letters to the insurer stay in English with a checked Spanish copy. Chinese is no longer offered, so do not say 3 languages. The automated browser suite has 443 checks. The model is still hosted Llama 3.3 70B on Cloudflare Workers AI; answers use cited source notes, and the server strips citation numbers that are not allowed. The main branch has 58 commits. Most commits carry a Claude co-author line (57 of 59 on the local branch): I directed and reviewed AI-assisted code. "Built" is fine; be ready to explain the design, and never claim I wrote every line by hand. The Nov 20 numbers (129 checks, 15 notes, 28 commits, 30% prompt cut) describe the earlier version; keep them off resumes.
+
 Stack: plain HTML, CSS and JavaScript (no build step), Cloudflare Pages with Pages Functions, Cloudflare Workers AI. Live site: https://next-step-2fg.pages.dev. Repo: nextstep-wildfire/next-step (public as of Nov 14, 2026; 28 commits as of Nov 20, 2026: 27 mine, plus the Nov 20 speed update, commit 962452a, which I directed and Claude wrote).
 
 - What it is: a free website that helps California wildfire survivors write one clear letter to their insurer. A chat gives answers tied to numbered source notes, and a letter builder drafts the letter in English, Spanish or Chinese. Built through the Fung Fellowship with mentorship from TAC.
@@ -196,7 +209,7 @@ Stack: plain HTML, CSS and JavaScript (no build step), Cloudflare Pages with Pag
 - Limits and testing: the free tier is 10,000 Workers AI neurons a day. At published prices and about 90 output tokens that was about 109 chat replies a day before the speed update, and about 142 to 158 after (computed, not measured; letters and explanations use their own tokens). A browser test script (tests/run.mjs, 129 checks, all passing Nov 20, 2026; the README said 34 before it was corrected) and a dev server with a mock AI cover the app. The source notes were last updated Nov 7, 2026.
 - Numbers (counted from the repo Nov 20, 2026, after the speed update): about 3,400 lines of JavaScript, HTML, CSS and JSON including tests and the dev server (1,454 in app.js, 578 in lib/core.js), 15 numbered source notes, 3 letter languages (English, Spanish, Chinese), 129 browser checks, 28 commits. Resume bullets may use these.
 - Speed update numbers (Nov 20, 2026). Measured with the exact Llama 3 tokenizer on my own mix of 30 test questions: the chat prompt went from 2,761 to 1,941 tokens on average (29.7% fewer); the 23 questions that match a topic went from 2,762 to 1,681 (39.1% fewer, a range of 26.2% to 49.0%); the 7 vague or non-English questions are 1.2% larger (about 34 tokens) because they still send all 15 notes. The 23 and 7 split is my choice, not real visitor traffic. Measured with a mock model set to Cloudflare's published speed (3.84 s to the first token, 48.9 tokens per second), a 70-token reply showed its first words at 3,851 ms against 5,277 ms for the whole answer before, which is 1.43 s (27%) earlier; the new code added 0.4 ms before the first words and 23.7 ms at the end, and about 0.015 ms to select notes. Streaming does not make the last word arrive sooner. A typical reply is about 60 tokens, so the blank wait before words appear drops from about 5.07 s to 3.84 s (24%); longer replies save more. Not measured: how much the shorter prompt speeds up the first word on the live site (between 0 and 1.5 s), real speed on the deployment, and the paid path; all timing here rests on a published benchmark, not on my site. Say "streams its replies and sends only the relevant source notes" and do not quote a time saving for the live site until it is timed in the browser.
-- My part: built the site and its backend, and led the user sessions that shaped it. Say "hosted model" for the AI.
+- My part: handled the technical side (site, backend, hosting, GitHub repo, integrating feedback) and led user sessions. Sabrina and Peggy are teammates; say the team where the work was shared. Say "hosted model" for the AI.
 - Accuracy notes: it is a student prototype, not legal or insurance advice. Say "grounded chat and letter generation on a hosted model", never "trained" or "ML model". No outcomes are claimed, and Bet 3 is untested. The note selector is keyword based, so a question that needs a note the keywords missed gets less to work from (the model is told it has only some notes); live spot tests of answer quality are still to do. A few people who help survivors reviewed the prototype informally; the facts in the source notes have not had a formal expert check.
 
 ### Resume Tailor (personal tool, Oct 2026, updated Nov 20, 2026)
@@ -210,11 +223,13 @@ Stack: Python, FastAPI, LaTeX, Claude API, pytest. Repo: resume-tailor (https://
 - Nov 20, 2026 update (more features): failed or cancelled queue rows have a Retry button; an optional switch logs each finished resume to the tracker automatically (skipping company and role pairs already logged, and the Add to tracker button asks before logging a duplicate); the queue is saved to disk so a restart does not lose finished rows (jobs that were running show as interrupted and can be retried); a link whose page is only a JavaScript loader is refused instead of tailored from nothing; each finished resume gets a short cover email draft built only from the job text and what is on the PDF (no model call); and scripts/sync_check.py checks the bank, the base resumes, this Master Doc copy and the website repo against each other, run as a test.
 - Accuracy notes: personal tool, not a product with users. Do not claim I wrote all the code. Resume bullets may use these numbers: 25 jobs per batch, 3 workers, 8 test jobs took 47% less time (2.52 s to 1.33 s, mocked model; 1.9x is the same result), a simulated 6 s model call cut 6 jobs by 66%, 92% of about 22,700 prompt tokens cacheable, 77 tests, 4 base resumes. Label the speedup as test jobs, not real runs, until scripts/bench_queue.py is run with the live model.
 
-### SightLine (Open Projects, ML team, Fall 2026, in progress)
+### SightLine (project in the Open Projects club; I am on SightLine's ML team, Fall 2026, in progress)
 
-Resume title rule (Nov 16, 2026): the project title is just "SightLine"; say "On the Open Projects ML team" in the first bullet.
+**Corrected Nov 29, 2026 (stated by me).** Open Projects is a club. SightLine is a project in that club. I am on the ML team for SightLine, not on an "Open Projects ML team". Use: "On the ML team for SightLine, a project in the Open Projects club". GitHub check the same day: PR #15 (SIG-63) and PR #16 (SIG-22) both merged to main on Nov 14, 2026, so every older note below saying opened, not merged, or say "building" for these two stages is out of date. Say "built" and "merged to main" for them, never shipped or deployed; the app itself is still being built. Other teammates wrote the YOLO scoring, the CLIP clustering (PR #3), the scoring worker and other scoring versions.
 
-Resume wording (Nov 16, 2026): the ML resume now says I built the CLIP ViT-B/32 embedding stage in PyTorch and OpenCV (about 0.4 seconds per clip on a CPU) and a scoring stage that blends CLIP prompts, novelty and sharpness with MMR. Both tickets have PRs opened, not merged. No Spearman or recall numbers on the resume, since the ratings were drafted from contact sheets.
+Resume title rule (Nov 16, 2026, corrected Nov 29, 2026): the project title is just "SightLine"; the first bullet says I am on the ML team for SightLine, a project in the Open Projects club.
+
+Resume wording (Nov 16, 2026): the ML resume now says I built the CLIP ViT-B/32 embedding stage in PyTorch and OpenCV (about 0.4 seconds per clip on a CPU) and a scoring stage that blends CLIP prompts, novelty and sharpness with MMR. Both PRs merged to main on Nov 14, 2026. No Spearman or recall numbers on the resume, since the ratings were drafted from contact sheets.
 
 Stack: Python, PyTorch, OpenCV, YOLO (team stack; not in my own pipelines), OpenCLIP (open_clip). Repo: sightline-ml-public. Resume heading lists Python, PyTorch, OpenCV, OpenCLIP, with no "in progress" tag (Nov 18, 2026).
 
@@ -254,7 +269,9 @@ Stack: ArcGIS Online, StoryMaps. Two-person group project.
 - Each feature characterized against four layers: TCAC/HCD opportunity areas, displacement-risk tracts, CalEnviroScreen 4.0, CAL FIRE fire hazard zones.
 - Delivered a research paper, a policy brief, and an interactive StoryMap. I wrote Methods, Results, Discussion (limitations), Abstract, and Appendices.
 
-### Movie Genre Classification (DSS Decal, Spring 2026)
+### Movie Genre Classification (Data Science Society DeCal, Spring 2026, group project)
+
+**Corrected Nov 29, 2026 (stated by me; matches the repo README and class deck).** This was a group project in the Data Science Society (DSS) DeCal. A DeCal is a student-run, for-credit course at UC Berkeley. The team was 5 students: Dominic, Ian, Patrick, Heesung and me. It was collective work, and I took part from the beginning to the end, from the ideation process to testing the models and delivering the presentation to the class. Describe results as the team's ("the team's final model", "helped test"); never imply I did it alone. "Final model": e5-large-v2 on title, tagline and overview, cutoff 3,000, threshold 0.28, Logistic Regression, Macro F1 0.6608 and Micro F1 0.6825. The class deck's comparison slide sets that 0.66 beside tree-model scores from a different setup (MiniLM, cutoff 2,000, threshold 0.25), so never claim that gap; on the same MiniLM setup Logistic Regression scored 0.545 and took about 1 minute versus about 12 for XGBoost.
 Data source (Oct 28, 2026): MovieLens and TMDB (with IMDb metadata fields), not Netflix. Name it just "Movie Genre Classification" on resumes (no brackets in project titles) and mention MovieLens and TMDB in the first bullet.
 Stack: Python, PyTorch, SentenceTransformers, scikit-learn, XGBoost, LightGBM. Repo: movie-genre-classification-nlp.
 - Multi-label genre prediction on 42K+ MovieLens/TMDB films across 20+ genres. Parsed nested IMDb metadata with regex; engineered log budget and revenue and release-time features.
@@ -385,7 +402,7 @@ Stack: Python. Repos: hog-dice-game, cats-typing-test, ants-vs-bees (private).
 - Ants: a tower defense game built with object-oriented programming, about 20 ant and bee classes that use inheritance (thrower, container, queen and more).
 
 ### Note on repos
-- Confirmed Nov 10, 2026: I did all the work in every project listed in this doc myself (course projects included); Hindsight is the exception, as described in its section.
+- Corrected Nov 29, 2026: individual projects listed in this doc are my own work (course projects included). Team projects are not solo work: Hindsight, SightLine, Next Step, Movie Genre Classification and SB 79 were done with teammates, as described in each section.
 - food-safety-eda is misnamed: it holds my Data 100 Cook County housing notebooks (Projects A1 and A2), the same work as Housing Price and Assessment Bias.
 
 ## Earlier roles at De Anza

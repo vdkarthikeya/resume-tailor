@@ -41,7 +41,7 @@ Skills live under [`.claude/skills/`](.claude/skills/). Cursor and Claude Code d
 | Skill | When to use |
 |---|---|
 | [session-log](.claude/skills/session-log/SKILL.md) | End of every session — append to `docs/RUNNING_NOTES.md` |
-| [resume-qa](.claude/skills/resume-qa/SKILL.md) | Any resume wording change, base/bank edit, or pre-send review — run the 4-step gate |
+| [resume-qa](.claude/skills/resume-qa/SKILL.md) | Drafting or tailoring any resume, any wording change, base/bank edit, or pre-send review — run the 4-step gate |
 | [resume-content-sync](.claude/skills/resume-content-sync/SKILL.md) | After accepted wording: sync Master Doc, bases/bank, and `vdkarthikeya.github.io` |
 
 Canonical checklist (also linked from the resume-qa skill): [`RESUME_RULES.md`](RESUME_RULES.md).
