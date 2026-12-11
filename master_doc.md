@@ -1,6 +1,6 @@
 # Master Doc: Everything I've Done
 
-(Source of truth for the resume tailor. Resume Tailor project entry updated Nov 20, 2026. Synced Nov 16, 2026 with the Claude Doc "Master Doc: Everything I've Done": both now hold the Nov 10 project entries, the approved Skills list, the Nov 14 Fung, Next Step and SightLine updates, and the plain-project-title rule. To refresh: export the doc as Markdown and replace this file.)
+(Source of truth for the resume tailor. Updated Dec 11, 2026 (Fung finish, DATA C8, Open Projects board, honorable mention). Resume Tailor project entry updated Nov 20, 2026. Synced Nov 16, 2026 with the Claude Doc "Master Doc: Everything I've Done": both now hold the Nov 10 project entries, the approved Skills list, the Nov 14 Fung, Next Step and SightLine updates, and the plain-project-title rule. To refresh: export the doc as Markdown and replace this file.)
 
 ## How to use this doc
 
@@ -11,8 +11,10 @@ This is the full-detail record behind my resumes and website. Those stay short; 
 | Guang Labs, Engineering Intern (May to Aug 2026) | Built an async Gemini video/image classification API and an in-app notification system |
 | IDX Exchange, Data Science Intern (Jun to Aug 2026) | Built a California home-price model, median error 8.64% |
 | CS 61A Course Staff (UCS1), Jun to Aug 2026 | Taught 4 weekly exam-prep sections, held office hours, helped write exam questions |
-| CDSS 198 Reader and Tutor, Aug 2026 to present | Careers seminar feedback plus Transfer Seminar exam reviews |
-| Fung Fellow, Health + Innovation, Aug 2026 to present | One of 3 students partnered with The After Collective, a nonprofit; building Next Step, a prototype that helps wildfire survivors with insurance |
+| CDSS 198 Reader (Careers seminar), Aug 2026 to present; Transfer Seminar tutor, Aug to Dec 2026 (ended) | Careers seminar feedback plus Transfer Seminar exam reviews |
+| DATA C8 Undergraduate Course Staff (UCS1), Jan to May 2027 (accepted Dec 4, hired Dec 11, 2026; 8 hrs/week) | Spring 2027 |
+| Open Projects Spring 2027 board, Director of SWE, Education Department (accepted Dec 8, 2026) | Spring 2027 |
+| Fung Fellow, Health + Innovation, Aug to Dec 2026 (final presentation Dec 8: judges gave our team 1 of 3 honorable mentions) | One of 3 students partnered with The After Collective, a nonprofit; building Next Step, a prototype that helps wildfire survivors with insurance |
 | CSM Junior Mentor, Sep 2026 to present | Weekly Transfer Affinity section for CS 88 / DATA C88C |
 | SightLine, Fall 2026 (a project in the Open Projects club; I am on its ML team) | ML pipeline for a smart-glasses daily recap app |
 | Projects | Next Step, Hindsight, Resume Tailor, SB 79 analysis, Movie Genres, Housing Bias, Spam Classifier, California Housing, Scheme Interpreter, Ngordnet, Build Your Own World |
@@ -93,7 +95,7 @@ XGBoost (400 trees, depth 8, learning rate 0.05, seed 42), 10 features, tested o
 
 ## Teaching, fellowship, and current roles
 
-### CDSS 198 Transfer Seminar, Undergraduate Course Staff (Tutor), Aug 2026 to present
+### CDSS 198 Transfer Seminar, Undergraduate Course Staff (Tutor), Aug 2026 to Dec 2026 (ended; not continuing in Spring 2027)
 
 - Attend both weekly class meetings (Tuesdays and Wednesdays) to help student study groups work through material.
 - Hold review sessions before exams for lower-division CS and data science courses, including CS 61A and Data 8.
@@ -106,7 +108,7 @@ XGBoost (400 trees, depth 8, learning rate 0.05, seed 42), 10 features, tested o
 - Give feedback on development plans, resumes, and cover letters.
 - Research and post job and internship listings on Ed Discussion, and help coordinate alumni and industry guest visits and CDSS Industry Nexus events.
 
-### Fung Fellow, Health + Innovation track, Aug 2026 to present
+### Fung Fellow, Health + Innovation track, Aug 2026 to Dec 2026
 
 - Selected for Berkeley's Fung Fellowship, which builds digital public-health tools with industry and community partners using human-centered design.
 - Placed on the team for The After Collective: a free, science-backed, trauma-informed AI recovery coach for disaster survivors, built with researchers at Stanford's Department of Psychiatry and Center for AI for Mental Health. It helps survivors complete recovery tasks such as room-by-room inventories of lost belongings for insurance or FEMA.
@@ -474,3 +476,12 @@ IBM Quantum Data Scientist Intern 2027 (Job 132776) recorded interview due about
 - **Failing a CS 61A midterm (setback story).** As a transfer student I felt out of place next to freshmen and upper-division students and was struggling in lower-division classes. I failed a CS 61A midterm, reached out to my TA, and he sat with me for two and a half hours, listening and telling me succeeding in the course was possible. I finished the course with a good grade. It is part of why I joined course staff.
 
 **Skills addition (Nov 5, 2026, stated by me).** I have already started MongoDB, started Gleam well before the class, and done entity resolution in Data 101. Approved for Skills lines: MongoDB (SWE, DS, ML), Gleam (SWE Languages), Entity Resolution (DS). Still not approved: dbt, Airflow, Spark. [MISSING] Specific MongoDB, Gleam and entity resolution work to name in an interview (assignment, query or project).
+
+## Update Dec 11, 2026 (Fung finish, new roles)
+- **Fung final presentation (Dec 8, 2026):** 8-minute pitch with a live demo of Next Step. The judges gave our team an honorable mention; 3 teams received one. Judges, our instructor David and classmates praised the slide and website design, and I did the whole design of the Next Step website and the slides (my design decisions). The fellowship ended Dec 2026, so the role dates are Aug 2026 to Dec 2026. Advisor feedback before the pitch (Dec 7, Adrienne Heinz and Abhi Jha of The After Collective): explain health impact and the trauma-informed design, address privacy, show the journey map and a breathing tool. Survivors' names must not appear anywhere; use aliases.
+- **Next Step today:** the site covers every exchange with the insurer (finished letter, plain explanations of insurer replies, call and adjuster-visit prep), with a 160s demo film on the live site, now also the portfolio card video.
+- **DATA C8 UCS1, Spring 2027:** offered Dec 3, accepted Dec 4, 2026. Jan 12 to May 19, 2027, 8 hrs/week. ERSO "Hired" email received Dec 11, 2026 (assignment DATA C8/C8-2, 20% appointment, adviser John DeNero), so it is official.
+- **Open Projects Spring 2027 board:** Director of SWE, Education Department. Interviewed Dec 7, offer Dec 8, accepted Dec 9, 2026.
+- **CDSS 198:** the Transfer Seminar tutor role ends this fall; the Career Seminar reader role continues into Spring 2027 (ERSO hired email Dec 9, 2026, Reader, 20%; offer letter due Dec 16, 2026).
+- **SightLine:** I received the team's "glue award" at the end-of-semester banquet for consistently showing up to every meeting and being very social, i.e. the glue of the team. Exact award name is [MISSING]; the site and ML resume just say "glue award" until he confirms.
+- Website and ML and PM resumes updated the same day (resume tailors for DS and SWE have no Fung entry).

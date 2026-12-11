@@ -13,6 +13,7 @@ Local tool: paste a job → tailor a one-page LaTeX resume using only facts from
 | `bank/` | Approved projects and courses |
 | `tailor.py` | Model prompt, bans, fit loop |
 | `RESUME_RULES.md` | Mandatory 4-step QA gate before wording ships |
+| `docs/design/` | UI design decisions copied from the portfolio site and Next Step; Forest palette + Geist type in `static/index.html` follow them |
 | `docs/RUNNING_NOTES.md` | Running log of every agent coding session (newest first) |
 | `vdkarthikeya.github.io` | Hosted resumes/PDFs — must stay in sync |
 
