@@ -13,7 +13,7 @@ Local tool: paste a job → tailor a one-page LaTeX resume using only facts from
 | `bank/` | Approved projects and courses |
 | `tailor.py` | Model prompt, bans, fit loop |
 | `RESUME_RULES.md` | Mandatory 4-step QA gate before wording ships |
-| `docs/design/` | UI design decisions copied from the portfolio site and Next Step; Forest palette + Geist type in `static/index.html` follow them |
+| `docs/design/` | UI design decisions copied from the portfolio site and Next Step. The tool UI follows their rules (flat, no glass or gradients) but deliberately uses its own Ember palette with Sora + Inter, not the site's Forest + Geist |
 | `docs/RUNNING_NOTES.md` | Running log of every agent coding session (newest first) |
 | `vdkarthikeya.github.io` | Hosted resumes/PDFs — must stay in sync |
 
