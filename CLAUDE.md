@@ -13,7 +13,7 @@ Local tool: paste a job → tailor a one-page LaTeX resume using only facts from
 | `bank/` | Approved projects and courses |
 | `tailor.py` | Model prompt, bans, fit loop |
 | `RESUME_RULES.md` | Mandatory 4-step QA gate before wording ships |
-| `docs/design/` | UI design decisions copied from the portfolio site and Next Step. The tool UI follows their rules (flat, no glass or gradients) but deliberately uses its own Ember palette with Sora + Inter, not the site's Forest + Geist |
+| `docs/design/` | All of Karthik's UI and writing rules, copied from the portfolio site and Next Step. Read `docs/design/README.md` before any UI or copy change. Tool palette (Nebula violet) and fonts (Outfit, DM Sans) are intentionally not the site's |
 | `docs/RUNNING_NOTES.md` | Running log of every agent coding session (newest first) |
 | `vdkarthikeya.github.io` | Hosted resumes/PDFs — must stay in sync |
 
@@ -44,6 +44,7 @@ Skills live under [`.claude/skills/`](.claude/skills/). Cursor and Claude Code d
 | [session-log](.claude/skills/session-log/SKILL.md) | End of every session — append to `docs/RUNNING_NOTES.md` |
 | [resume-qa](.claude/skills/resume-qa/SKILL.md) | Drafting or tailoring any resume, any wording change, base/bank edit, or pre-send review — run the 4-step gate |
 | [resume-content-sync](.claude/skills/resume-content-sync/SKILL.md) | After accepted wording: sync Master Doc, bases/bank, and `vdkarthikeya.github.io` |
+| [ui-rules](.claude/skills/ui-rules/SKILL.md) | Any change to `static/index.html`, UI text, colors or fonts |
 
 Canonical checklist (also linked from the resume-qa skill): [`RESUME_RULES.md`](RESUME_RULES.md).
 

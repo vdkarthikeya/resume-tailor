@@ -8,25 +8,26 @@
 <script>try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400..700&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&family=DM+Sans:wght@400..700&display=swap" rel="stylesheet">
 <style>
-  /* Ember palette with Sora (headings, labels, buttons) and Inter (reading text). A deliberate departure from the portfolio's
-     Forest + Geist look (docs/design/): this is a working tool, so warm graphite with one amber accent. Flat surfaces, no gradients, no glass. */
+  /* Nebula palette (violet, sampled from the reference nebula image) with Outfit (headings, labels, buttons) and DM Sans (reading text).
+     The tool deliberately differs from the portfolio's Forest + Geist; every other rule in docs/design/ still applies:
+     flat surfaces, no gradients, glass, emoji, em dashes or filler copy. */
   :root, :root[data-theme=dark] {
-    --bg:#14110F; --bg2:#1D1916; --card:#1D1916; --card-line:#2D2722; --field:#14110F;
-    --ink:#F2ECE4; --mute:#A89E93; --line:#2D2722; --acc:#E8A33D; --acc-ink:#1A1306; --acc-hover:#F4BE6A; --acc-hover-ink:#1A1306;
-    --teal:#E8A33D; --teal-soft:rgba(232,163,61,.10); --tan:#8A6A35; --head:#F0B556; --hot:#F4BE6A;
-    --ok:#8FD9A8; --okbd:#4FA874; --warn:#D9C26A; --warnbd:#8a7a3a; --bad:#FF7A6B;
-    --add:rgba(79,168,116,.16); --del:rgba(217,194,106,.10); --shadow:none; --focus:#F4BE6A; color-scheme:dark;
+    --bg:#0F0B1A; --bg2:#171227; --card:#171227; --card-line:#261E3D; --field:#0F0B1A;
+    --ink:#ECE8F7; --mute:#A39BBD; --line:#261E3D; --acc:#4A2FA0; --acc-ink:#F1EEFB; --acc-hover:#B79CFF; --acc-hover-ink:#130E22;
+    --teal:#4A2FA0; --teal-soft:rgba(183,156,255,.10); --tan:#7B62C9; --head:#B9A3F5; --hot:#B79CFF;
+    --ok:#6FD3C2; --okbd:#4FB8A8; --warn:#D9B26A; --warnbd:#8f7440; --bad:#FF9D8C;
+    --add:rgba(79,184,168,.16); --del:rgba(217,178,106,.12); --shadow:none; --focus:#B79CFF; color-scheme:dark;
   }
   :root[data-theme=light] {
-    --bg:#F4F1EC; --bg2:#E9E4DC; --card:#FBFAF7; --card-line:#DDD6CB; --field:#FFFFFF;
-    --ink:#1A1612; --mute:#6B6258; --line:#DDD6CB; --acc:#1A1612; --acc-ink:#F4F1EC; --acc-hover:#9A5A12; --acc-hover-ink:#FFFFFF;
-    --teal:#1A1612; --teal-soft:rgba(154,90,18,.09); --tan:#B8935A; --head:#8A5212; --hot:#C27A1E;
-    --ok:#1F6B43; --okbd:#2F8F5B; --warn:#7A5F10; --warnbd:#B8993A; --bad:#B23A2C;
-    --add:rgba(47,143,91,.13); --del:rgba(184,153,58,.20); --shadow:none; --focus:#C27A1E; color-scheme:light;
+    --bg:#F1EFF7; --bg2:#E4E0F0; --card:#E4E0F0; --card-line:#D2CCE4; --field:#F1EFF7;
+    --ink:#140F24; --mute:#5A5170; --line:#D2CCE4; --acc:#2E1D6B; --acc-ink:#FFFFFF; --acc-hover:#4A2FA0; --acc-hover-ink:#FFFFFF;
+    --teal:#2E1D6B; --teal-soft:rgba(74,47,160,.10); --tan:#6A4FC0; --head:#4A2FA0; --hot:#6D4FD0;
+    --ok:#0F5A53; --okbd:#0E8274; --warn:#8a5a1a; --warnbd:#b58a45; --bad:#a93a2c;
+    --add:rgba(14,130,116,.14); --del:rgba(181,138,69,.20); --shadow:none; --focus:#6D4FD0; color-scheme:light;
   }
-  :root { --display:"Sora","Inter",system-ui,sans-serif; --ui:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  :root { --display:"Outfit","DM Sans",system-ui,sans-serif; --ui:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   * { box-sizing:border-box; }
   html { scroll-behavior:smooth; }
   body { margin:0; min-height:100vh; color:var(--ink); background:var(--bg); font:400 15px/1.65 var(--ui); -webkit-font-smoothing:antialiased; transition:background .3s, color .3s; }
@@ -38,8 +39,6 @@
   @keyframes render { from { clip-path:inset(0 0 100% 0); } to { clip-path:inset(0 0 0 0); } }
   @keyframes scan { 0% { top:0; opacity:1; } 90% { opacity:1; } 100% { top:100%; opacity:0; } }
   @media (prefers-reduced-motion:reduce) { .brand, .brand::after { animation:none; } .brand::after { display:none; } }
-  .tagline { font:500 14px var(--display); color:var(--mute); margin-top:10px; }
-  .tagline::before { content:""; display:inline-block; width:18px; height:2px; background:var(--hot); vertical-align:middle; margin-right:10px; }
   #status { display:block; margin-top:8px; font-size:12px; color:var(--mute); }
   #theme { position:absolute; right:32px; top:28px; width:42px; height:42px; padding:0; border-radius:10px; display:grid; place-items:center; background:var(--card); border:1px solid var(--card-line); color:var(--head); }
   #theme:hover:not(:disabled) { background:var(--teal-soft); border-color:var(--tan); }
@@ -173,7 +172,6 @@
   </div>
   <div class="sr" id="live" aria-live="polite"></div>
   <h1 class="brand">Resume <b>Tailor</b></h1>
-  <div class="tagline">One page. Every fact checked.</div>
   <span class="sub" id="status"></span>
 </header>
 <main>
@@ -193,7 +191,7 @@
       </details>
     </div>
     <div class="card">
-      <h2><span class="n">2</span>Base resume</h2>
+      <h2><span class="n">2</span>Base Resume</h2>
       <input type="hidden" id="base" value="auto">
       <div class="dd" id="baseDd" data-open="false">
         <button type="button" class="dd-btn" id="ddBtn" aria-haspopup="listbox" aria-expanded="false" aria-controls="ddList" aria-label="Base resume">
@@ -206,7 +204,7 @@
       <label style="display:flex;gap:8px;align-items:center;margin-top:14px"><input type="checkbox" id="mock"> Dry run without the AI (only reorders skills, free)</label>
       <label style="display:flex;gap:8px;align-items:center;margin-top:8px"><input type="checkbox" id="autoTrack"> Add to the tracker when each resume is ready (skips ones already logged)</label>
       <button class="primary" id="go">Tailor my resume</button>
-      <div class="hint">This adds the job to the queue and runs in the background, so you can paste the next one right away.</div>
+      
       <div class="msg" id="genmsg"></div>
     </div>
     <div class="card hide" id="queueCard">
@@ -229,13 +227,13 @@
       <div class="sub" id="tracksub" style="margin-top:4px"></div>
     </div>
     <div class="card" style="padding:10px">
-      <div class="pdf-empty" id="pdfEmpty">Your tailored resume appears here. Paste a job on the left and it is built in the background.</div>
+      <div class="pdf-empty" id="pdfEmpty">No resume yet.</div>
       <iframe id="pdf" class="hide" title="Resume preview"></iframe>
     </div>
   </section>
   <section class="col-res">
     <div class="card hide" id="report">
-      <h2>What changed</h2>
+      <h2>What Changed</h2>
       <div id="summary" style="font-size:14px"></div>
       <div class="stat" id="stats" style="margin-top:8px"></div>
       <div id="kw" class="chips" style="margin-top:8px"></div>
@@ -243,17 +241,17 @@
       <div id="gaps" style="margin-top:8px"></div>
     </div>
     <div class="card hide" id="emailCard">
-      <h2>Email draft <span class="sub">(short, uses only what is on this resume)</span></h2>
+      <h2>Email Draft <span class="sub">(short, uses only what is on this resume)</span></h2>
       <input type="text" id="emailSubject" readonly aria-label="Email subject">
       <textarea id="emailBody" rows="8" readonly aria-label="Email body" style="margin-top:8px"></textarea>
       <div class="actions" style="margin-top:8px"><button type="button" id="emailCopy">Copy email</button><span class="msg" id="emailMsg"></span></div>
     </div>
     <div class="card hide" id="atsCard">
-      <h2>ATS check</h2>
+      <h2>ATS Check</h2>
       <div id="atsBody"></div>
     </div>
     <div class="card hide" id="slotsCard">
-      <h2>Review edits <span class="sub">(untick to keep your original for that part)</span></h2>
+      <h2>Review Edits <span class="sub">(untick to keep your original for that part)</span></h2>
       <div id="slots"></div>
     </div>
   </section>
