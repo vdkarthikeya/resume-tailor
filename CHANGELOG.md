@@ -55,3 +55,8 @@ Estimated, not measured:
 - Shorter answers saved less than expected: the entry bullets are only about 1,200 characters, so returning unchanged ones as an index saves roughly 20 to 45% of that part, a few seconds at most.
 
 Not known yet: the real seconds saved per job from caching, and whether caching helps in Claude Code subscription mode, where the CLI manages its own cache. Run `python scripts/bench_queue.py jd1.txt jd2.txt jd3.txt` (without `--mock`) for real numbers, and compare with the old code by checking out `fc03e80` and timing `python tailor.py --jd-file jd1.txt`.
+
+### Dec 11, 2026 (Fung wrap-up)
+- ML and PM resumes: Fung Fellow ends Dec 2026, past tense, honorable mention at the final presentation added. Rebuilt PDFs live in the website repo. Not added yet: DATA C8 UCS1 (Spring 2027, hiring paperwork pending), Open Projects Director of SWE (Education), SightLine glue award (wording pending). Master Doc not yet synced.
+- Dec 11 later: honorable mention reworded (1 of 3 teams, judges), ML bullet now says "technical work and design". master_doc.md synced; the Claude Doc copy still needs the same update.
+- Dec 11 later: ML and PM resumes swap the CDSS 198 entry for DATA C8 (UCS1, Jan - May 2027, under Professors DeNero and Sridharan); a separate entry pushed ML to 2 pages. SightLine bullet on ML mentions the glue award.
