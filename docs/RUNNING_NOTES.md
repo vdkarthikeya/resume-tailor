@@ -6,6 +6,30 @@ Required by [`CLAUDE.md`](../CLAUDE.md): read at session start; when the user sa
 
 ---
 
+## 2026-12-11 (Tool UI restyle, design rules copied in)
+
+### Context
+- User checked that the Dec 11 resume and website updates (Fung finish, DATA C8, Open Projects board, glue award) were reflected, then asked for a better tool UI using the design decisions from `vdkarthikeya.github.io` and `fung-fellowship`, and said they will use the tool for job applications next.
+
+### Done
+- Checked state: both repos in sync (`sync_check.py` repo and `--site`), resume commits `e25dfc1`, `e6b9d3e`, `621838e`, `71fe73d`; website commits are local and unpushed.
+- Copied every rule and design doc into [`docs/design/`](design/README.md) (`website/` and `fung-next-step/`) and added the `ui-rules` skill and a `CLAUDE.md` row so the rules never have to be repeated.
+- Restyled `static/index.html` (CSS and a few copy lines only): flat surfaces, no glass or gradients or corner marks, Outfit for headings and DM Sans for reading text, title case headings. Removed the tagline, the long empty-state sentence ("No resume yet.") and the hint under the Tailor button. Went through Forest and Geist, amber, and violet before settling on classic black and white.
+- Tests: 79 passed and sync check OK, run in a copy of the repo without `tracker_config.json` so nothing posted to the real tracker. A dry-run tailor worked in the browser.
+- Committed `9b2efc5`, `f2bbea4`, `0fd5118`, `4d4cc2c`, plus the pending SightLine "PRs #15 and #16 merged" corrections in `README.md`, `master_doc.md` and `docs/design/website/about-karthik.md`.
+
+### Decisions
+- The tool's palette (classic black and white) and fonts (Outfit, DM Sans) deliberately differ from the site's Forest and Geist. Every other rule in `docs/design/website/website-rules.md` still applies, including no filler copy.
+- Never run `pytest` in this folder while `tracker_config.json` exists; use a copy without it.
+
+### Open
+- Rotate the tracker token (printed in an earlier chat); delete the 7 test PDFs in Drive; fix the tests so they cannot post to the real tracker.
+- Push both repos (resume-tailor and the website); website has several unpushed commits.
+- Glue award exact name is still `[MISSING]`. PM option is still in the base resume dropdown (retire PM is unfinished). Untracked `.agents/` and `AGENTS.md` left alone.
+- Not tested: a real AI tailoring run and the live tracker or Sheet connection with the new UI. The browser showed one 409 console error on load, not investigated.
+
+---
+
 ## 2026-11-29 (Second reel added to the QA gate)
 
 ### Context
