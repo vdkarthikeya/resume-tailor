@@ -2,7 +2,7 @@
 
 ## 2026-12-11 (Movie Genre Macro F1 corrected)
 - The ML resume bullet said the team's final model scored 0.66 Macro F1 on 14 genres. The notebook's saved results chart says Macro 0.6473 and Micro 0.6715 for that setup (e5-large, cutoff 3,000, threshold 0.28), and the notebook's 3,000 cutoff keeps 10 genres, not 14. The bullet now reads "scored 0.65 Macro F1" with no genre count. Updated `resumes/ml.tex`, `drafts`, `bank/projects.json`, `master_doc.md` and the site's `resumes/src/resume_ml.tex`; rebuilt the hosted ML PDF and `Resume.pdf`.
-- `tests/test_all.py::test_track_local` fails on main, before and after this change: it reaches the real Apps Script tracker webhook (mode google) instead of local. Not fixed here.
+- Tests no longer touch the real tracker. `tests/test_all.py` only patched `google_ready`, but `log_application` calls `webhook_cfg()`, which reads the real webhook from `tracker_config.json`. Three test runs on Dec 11 added 21 fake Acme and Coinbase rows to the Google sheet and matching PDFs to the Drive folder. New `tests/conftest.py` hides the real webhook from every test (only a 127.0.0.1 test server is accepted), and `test_tests_cannot_reach_the_real_tracker` guards it. All 80 tests pass. The 21 sheet rows were cleared; the Drive PDFs need deleting by hand.
 
 ## 2026-11-20 (Numbers-only bold, percentages)
 - House rule: only numbers are bold in a bullet, and every number is bold. Enforced by `tex_slots.numbers_only_bold` and `unbolded_numbers`, the tailor prompt, `check_bullet_text`, a test, and the bank and all four base resumes were rewritten to follow it.

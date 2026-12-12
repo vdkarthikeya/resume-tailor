@@ -742,3 +742,9 @@ def test_nov21_resume_rules():
         assert "UC Berkeley EECS" not in tex and ("CS 61A" not in tex or "UC Berkeley Electrical Engineering and Computer Sciences" in tex), v  # EECS spelled out for context
         for m in re.finditer(r"(\\uline\{)?GitHub\}", tex):
             assert m.group(1), (v, "GitHub link is not underlined")
+
+
+def test_tests_cannot_reach_the_real_tracker():
+    """Guards the conftest fixture: the real webhook in tracker_config.json must be invisible here."""
+    import tracker
+    assert tracker.webhook_cfg() is None and tracker.google_ready() is False
