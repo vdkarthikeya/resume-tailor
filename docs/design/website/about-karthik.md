@@ -30,7 +30,7 @@ Short context so site content stays accurate. The full record is his Master Doc,
 
 ## Projects
 
-- **SightLine** (Open Projects, ML team, Fall 2026): CLIP embedding stage and a clip-scoring pipeline for a smart-glasses daily recap app. PRs opened, not merged.
+- **SightLine** (Open Projects, ML team, Fall 2026): CLIP embedding stage and a clip-scoring pipeline for a smart-glasses daily recap app. Both PRs are merged to main (#15 scoring MVP and #16 CLIP embeddings, merged Nov 14, 2026). The app itself is still being built.
 - **Next Step** (Fung, final presentation Dec 8, 2026: 8-minute pitch with live demo; judges gave the team one of 3 honorable mentions, praising slide and website design; Karthik designed both the site and the slides; the Next Step site now covers every exchange with the insurer, not only letters): free site that helps California wildfire survivors write one clear letter to their insurer. Grounded chat on a hosted model, letters in English, Spanish, Chinese.
 - **Movie Genre Classification**: multi-label genres from plot text, 42K+ films. The notebook's best Macro F1 is 0.647 (Micro 0.672, e5-large, cutoff 3000, threshold 0.28). The resume and Master Doc say 0.66; that mismatch is unresolved, so the site states no F1 number.
 - **SB 79 Transit Housing Analysis**: GIS analysis of where Los Angeles can build denser housing near transit. Co-authored with Salvador Regla (StoryMap byline). The fire-hazard and displacement overlays were added by the co-analyst, so the site frames those checks as team work ("we").
@@ -46,11 +46,11 @@ Short context so site content stays accurate. The full record is his Master Doc,
 - Boundary.0: helped launch, not cofounder. Dean's Cabinet: represents CDSS majors as a whole.
 - CS 61A: "taught" 4 weekly sections. 200+ students is class size, not his caseload. Do not mention Gradescope autograders.
 - Next Step AI is a hosted model, never "trained" or "ML model." It is a student prototype, no outcomes claimed. Say mentorship from The After Collective, not "built for" them.
-- Hindsight: "co-designed." SightLine: "building" or "PR opened." SB 79: "with a co-author", never solo work.
+- Hindsight: "co-designed." SightLine: "built" and "merged" for the CLIP embedding stage and the scoring pipeline, "building" only for the app as a whole. SB 79: "with a co-author", never solo work.
 - No course codes in prose, full course names only.
 - Scheme Interpreter: no tail-call optimization claim. The code's `optimize_tail_calls` is still the course stub, and `let` and `cond` bodies are unfilled. Lexical scoping, closures and recursion work.
 - SB 79: no zoning-feature count on the site. The site said 6,413 while the StoryMap captions say 6,528 and 6,493. The StoryMap's maps are sign-in gated, so do not link it until sharing is set to Public.
-- SightLine: no "In progress" tag. Say "building" and "pull requests are open".
+- SightLine: no "In progress" tag. Say the two stages are "built" and "merged to main", never "PR opened" or "not merged" (stale since Nov 14, 2026), and never "shipped" or "deployed".
 
 ## Where the Master Doc is wrong for the website
 
@@ -69,3 +69,10 @@ The Master Doc is written for resumes and is broader than the site. For website 
 ## Keeping this current
 
 When roles, projects or accuracy rules change in the Master Doc, update this skill in the same change.
+
+## Status claims go stale (check before writing)
+
+- Statuses like merged, open, live, deployed, done and in progress are perishable. Before writing or repeating one in any file, check the source: `gh pr list --repo <owner/repo> --author vdkarthikeya --state all` for PRs, the live URL for deploys, Linear for tickets. Do not copy a status from an older note.
+- When a status changes, fix it in every place in the same pass: this skill, the website-rules skill, `data.js`, `assets/projects/cards.json`, `notes/feedback.md`, and in resume-tailor the Master Doc, README and the `docs/design/website` copies.
+- Never write "PR opened" or "not merged" for SightLine. PR #15 and #16 were merged on Nov 14, 2026. The Master Doc recorded this on Nov 29 but this skill was not updated, so the old claim lived on for weeks.
+- Accuracy numbers need their caveat with them. The SightLine scoring results (Spearman 0.893, top-10 recall 9 of 10) come from 3 videos with ratings drafted from contact sheets, so they are indicative only and are not published anywhere until ground-truth footage exists.

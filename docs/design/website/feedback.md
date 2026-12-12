@@ -104,7 +104,7 @@ Merged into local `main` (fast-forward, commit 9481804). Not pushed, so not live
 | Scheme line claimed tail-call optimization | Projects | Code has the TCO stub unfilled. Line now says eval/apply with lexically scoped environments, so closures and recursion work | fixed Nov 28 on branch |
 | SB 79 line said 6,413 features; StoryMap captions say 6,528 and 6,493 | Projects | Count removed from the line. The StoryMap's maps need an ArcGIS sign-in, so it is not linked. resume-tailor and the Master Doc still say 6,413 | site fixed; resume and Master Doc open (Karthik's call) |
 | Movie Genre Macro F1: notebook best 0.647, resume and Master Doc say 0.66 | Projects card image, resumes | Site line states no number; the card chart shows the notebook's real values. Which number is right for the resume is Karthik's call | open (resume and Master Doc) |
-| SightLine showed an "In progress" status label | Projects | Against the no-tags rule. Removed; SightLine is now a set piece whose note says the pull requests are open | fixed Nov 28 on branch |
+| SightLine showed an "In progress" status label | Projects | Against the no-tags rule. Removed; SightLine is now a set piece whose note said the pull requests were open (both merged Nov 14, so the card now says "merged") | fixed Nov 28 on branch |
 | SightLine public README says "nothing to show for my part yet" | GitHub | Stale now that the embedding and scoring stages exist locally | open |
 
 ## Layout / UX

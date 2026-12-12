@@ -15,5 +15,5 @@ Hard rules, repeated here so they are never missed:
 - Flat surfaces: no glassmorphism, no gradient washes, no mesh blobs, no 3D icons, no custom cursor, no marquee.
 - Light mode stays cool and neutral, never cream or warm paper. Dark and light both pass WCAG AA.
 - Every animation has a reduced-motion path. Nothing overflows horizontally at 375px.
-- The tool's palette (Nebula violet) and fonts (Outfit, DM Sans) are intentionally different from the site's Forest + Geist. Do not switch them back unless asked.
+- The tool's palette (classic black and white) and fonts (Outfit, DM Sans) are intentionally different from the site's Forest + Geist. Do not switch them back unless asked.
 - Do not ask Karthik to repeat these rules. If one is unclear, read the docs first.

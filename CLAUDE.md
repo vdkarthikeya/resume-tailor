@@ -13,7 +13,7 @@ Local tool: paste a job → tailor a one-page LaTeX resume using only facts from
 | `bank/` | Approved projects and courses |
 | `tailor.py` | Model prompt, bans, fit loop |
 | `RESUME_RULES.md` | Mandatory 4-step QA gate before wording ships |
-| `docs/design/` | All of Karthik's UI and writing rules, copied from the portfolio site and Next Step. Read `docs/design/README.md` before any UI or copy change. Tool palette (Nebula violet) and fonts (Outfit, DM Sans) are intentionally not the site's |
+| `docs/design/` | All of Karthik's UI and writing rules, copied from the portfolio site and Next Step. Read `docs/design/README.md` before any UI or copy change. Tool palette (classic black and white) and fonts (Outfit, DM Sans) are intentionally not the site's |
 | `docs/RUNNING_NOTES.md` | Running log of every agent coding session (newest first) |
 | `vdkarthikeya.github.io` | Hosted resumes/PDFs — must stay in sync |
 
