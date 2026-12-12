@@ -6,6 +6,26 @@ Required by [`CLAUDE.md`](../CLAUDE.md): read at session start; when the user sa
 
 ---
 
+## 2026-12-11 (later: README screenshots, Macro F1 fix, tracker test isolation)
+
+### Context
+- Asked from the website project to add images to the GitHub repos, then to fix the Movie Genre number on the resume and to check whether tests had written to the real tracker.
+
+### Done
+- README now shows the new tool look in dark and light (headless Chrome at 2x against a dry run on a made-up posting); old-look screenshots 01 to 05 deleted. The queue panel is hidden in the capture because it held a real application.
+- Movie Genre bullet changed from "0.66 Macro F1 on 14 genres" to "0.65 Macro F1" in `resumes/ml.tex`, the draft, `bank/projects.json`, `master_doc.md` and the site's `resume_ml.tex`. Evidence: the notebook's saved chart (Macro 0.6473, Micro 0.6715) and its cutoff cell (10 genres). Hosted ML PDF and `Resume.pdf` rebuilt, one page. `sync_check.py --site` OK.
+- Found that three pytest runs (and mine at 4:10pm) had added 21 fake Acme and Coinbase rows to the real Google sheet and PDFs to the Drive folder. Cleared sheet rows 95 to 115. Added `tests/conftest.py` (hides the real webhook from every test) and `test_tests_cannot_reach_the_real_tracker`. 80 tests pass. Commit `181fe69`. Pushed all local commits, including the UI restyle ones.
+
+### Decisions
+- Public numbers follow the notebook, not the class deck. Never write 0.66 or 0.68, never state a genre count.
+- Mistake to avoid: I ran the full test suite before reading the "never run pytest while `tracker_config.json` exists" decision in the entry below. Read this log at session start.
+
+### Open
+- Delete the Acme PDFs in the Drive resume folder by hand (the connector cannot trash them). Rotate the tracker token.
+- The live Claude Doc Master Doc still says 0.66 and 0.68.
+- `tests/fixtures` still contain 0.66 (sample resumes for parser tests).
+- Glue award exact name, PM option in the dropdown, a real AI tailoring run with the new UI, and the 409 console error on load are still open from the earlier entry.
+
 ## 2026-12-11 (Tool UI restyle, design rules copied in)
 
 ### Context
