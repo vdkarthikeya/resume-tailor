@@ -8,7 +8,7 @@ Python · FastAPI · LaTeX · Claude
 
 </div>
 
-<p align="center"><img src="docs/img/00-hero-dark.png" alt="Resume Tailor: job description on the left, tailored one-page resume on the right" width="900"></p>
+<p align="center"><img src="docs/img/00-hero-dark.png" alt="Resume Tailor in dark mode: the job and base resume on the left, the tailored one-page resume in the middle, and the changes, email draft and ATS check on the right" width="900"></p>
 
 ## Why it exists
 
@@ -31,19 +31,17 @@ Generic resume tailors rewrite freely, and that is how invented metrics and borr
 
 ## Screenshots
 
-| Job input | What changed |
-|---|---|
-| ![Input](docs/img/01-input.png) | ![What changed](docs/img/03-what-changed.png) |
+The current look, in dark and light mode. Job and base resume on the left, the one-page PDF in the middle, and what changed, the email draft and the ATS check on the right.
 
-| ATS check | Review edits (old vs new, with evidence) |
-|---|---|
-| ![ATS check](docs/img/04-ats-check.png) | ![Review edits](docs/img/05-review-edits.png) |
+<p align="center"><img src="docs/img/00-hero-dark.png" alt="Resume Tailor in dark mode after a run" width="900"></p>
+
+<p align="center"><img src="docs/img/01-new-look-light.png" alt="Resume Tailor in light mode after a run" width="900"></p>
+
+These were taken on a made-up sample machine learning internship posting. I ran it as a dry run, which skips the AI and only reorders the skills, so "What Changed" is short. The company field is empty because the sample posting has no company name, and the tool says so.
 
 The tailored output, one page, same layout as the base:
 
 <p align="center"><img src="docs/img/06-output-resume.png" alt="Tailored resume output" width="720"></p>
-
-These screenshots are a real run against a sample ML internship posting.
 
 ## Features
 
