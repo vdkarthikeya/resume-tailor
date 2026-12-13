@@ -6,6 +6,12 @@ Required by [`CLAUDE.md`](../CLAUDE.md): read at session start; when the user sa
 
 ---
 
+## 2026-12-12 (Spring 2027 dates, Glue Award)
+
+### Done
+- "Incoming Spring 2027" is now "Spring 2027" on all four resumes and on the site (DATA C8, Open Projects director). Hosted PDFs rebuilt.
+- Glue award name confirmed from the certificate and added to the ML resume, the SightLine card and `master_doc.md`. Merged and pushed both repos at the user's request.
+
 ## 2026-12-11 (later: README screenshots, Macro F1 fix, tracker test isolation)
 
 ### Context

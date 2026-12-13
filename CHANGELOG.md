@@ -60,6 +60,9 @@ Estimated, not measured:
 
 Not known yet: the real seconds saved per job from caching, and whether caching helps in Claude Code subscription mode, where the CLI manages its own cache. Run `python scripts/bench_queue.py jd1.txt jd2.txt jd3.txt` (without `--mock`) for real numbers, and compare with the old code by checking out `fc03e80` and timing `python tailor.py --jd-file jd1.txt`.
 
+### Dec 12, 2026
+- All four resumes: DATA C8 dates read "Spring 2027" instead of "Incoming Spring 2027". ML names the SightLine "Glue Award".
+
 ### Dec 11, 2026 (Fung wrap-up)
 - ML and PM resumes: Fung Fellow ends Dec 2026, past tense, honorable mention at the final presentation added. Rebuilt PDFs live in the website repo. Not added yet: DATA C8 UCS1 (Spring 2027, hiring paperwork pending), Open Projects Director of SWE (Education), SightLine glue award (wording pending). Master Doc not yet synced.
 - Dec 11 later: honorable mention reworded (1 of 3 teams, judges), ML bullet now says "technical work and design". master_doc.md synced; the Claude Doc copy still needs the same update.

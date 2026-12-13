@@ -483,5 +483,5 @@ IBM Quantum Data Scientist Intern 2027 (Job 132776) recorded interview due about
 - **DATA C8 UCS1, Spring 2027:** offered Dec 3, accepted Dec 4, 2026. Jan 12 to May 19, 2027, 8 hrs/week. ERSO "Hired" email received Dec 11, 2026 (assignment DATA C8/C8-2, 20% appointment, adviser John DeNero), so it is official.
 - **Open Projects Spring 2027 board:** Director of SWE, Education Department. Interviewed Dec 7, offer Dec 8, accepted Dec 9, 2026.
 - **CDSS 198:** the Transfer Seminar tutor role ends this fall; the Career Seminar reader role continues into Spring 2027 (ERSO hired email Dec 9, 2026, Reader, 20%; offer letter due Dec 16, 2026).
-- **SightLine:** I received the team's "glue award" at the end-of-semester banquet for consistently showing up to every meeting and being very social, i.e. the glue of the team. Exact award name is [MISSING]; the site and ML resume just say "glue award" until he confirms.
+- **SightLine:** I received the team's "glue award" at the end-of-semester banquet for consistently showing up to every meeting and being very social, i.e. the glue of the team. Exact name from the certificate: "Glue Award" (SightLine, presented December 8, 2026 at the Open Projects Fall 2026 Banquet Ceremony). The site and ML resume use that name.
 - Website and ML and PM resumes updated the same day (resume tailors for DS and SWE have no Fung entry).

@@ -133,4 +133,5 @@ Merged into local `main` (fast-forward, commit 9481804). Not pushed, so not live
 
 ## Dec 11, 2026 content update
 - Done: Fung dates end Dec 2026 with presentation and honorable mention bullet; DATA C8 UCS1 (Spring 2027) in Teaching; Open Projects Director of SWE (Education Dept) in Leadership; Next Step line and demo film refreshed from the live Next Step site.
-- Open: SightLine "glue award" (Karthik will give the exact name and wording when home), then add to the SightLine card. Confirm the exact honorable mention wording (Fung final presentation). Resume-tailor, Master Doc and memory not yet synced.
+- Done Dec 12: the award is the "Glue Award" (from the certificate), on the SightLine card note and the ML resume. "Incoming" dropped from the Spring 2027 roles on the site and all four resumes.
+- Open: Confirm the exact honorable mention wording (Fung final presentation). Resume-tailor, Master Doc and memory not yet synced.
