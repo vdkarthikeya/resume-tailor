@@ -267,7 +267,7 @@ Stack: Python, PyTorch, OpenCV, YOLO (team stack; not in my own pipelines), Open
 
 Stack: ArcGIS Online, StoryMaps. Two-person group project.
 
-- GIS eligibility engine flagging zoning features in the City of Los Angeles near qualifying transit stops under SB 79 (denser housing near transit). Final layer: 6,413 zoning features.
+- GIS eligibility engine flagging zoning features in the City of Los Angeles near qualifying transit stops under SB 79 (denser housing near transit). Final layer: 6,413 zoning features (do not state this count on resumes or the site: the StoryMap captions differ). Co-authored with Salvador Regla.
 - Each feature characterized against four layers: TCAC/HCD opportunity areas, displacement-risk tracts, CalEnviroScreen 4.0, CAL FIRE fire hazard zones.
 - Delivered a research paper, a policy brief, and an interactive StoryMap. I wrote Methods, Results, Discussion (limitations), Abstract, and Appendices.
 

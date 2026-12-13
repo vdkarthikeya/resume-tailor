@@ -61,6 +61,7 @@ Estimated, not measured:
 Not known yet: the real seconds saved per job from caching, and whether caching helps in Claude Code subscription mode, where the CLI manages its own cache. Run `python scripts/bench_queue.py jd1.txt jd2.txt jd3.txt` (without `--mock`) for real numbers, and compare with the old code by checking out `fc03e80` and timing `python tailor.py --jd-file jd1.txt`.
 
 ### Dec 12, 2026
+- PM resume: SB 79 bullet names the co-author and drops the zoning count; removed the Next Step project entry, which repeated the Fung Fellowship section.
 - All four resumes: degree line is now "B.A. in Data Science, Conc. in Applied Mathematics", matching the site. A little more space between the role line and the first bullet.
 - All four resumes: DATA C8 dates read "Spring 2027" instead of "Incoming Spring 2027". ML names the SightLine "Glue Award".
 
