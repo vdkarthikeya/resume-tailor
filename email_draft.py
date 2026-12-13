@@ -26,7 +26,7 @@ def build(company: str, role: str, keywords: list[str], pdf_text: str, base_name
     lines = [
         f"Hi,",
         "",
-        f"I am applying for the {role_txt} role{at}. I am a senior at UC Berkeley studying Data Science and Applied Mathematics, and my resume is attached.",
+        f"I am applying for the {role_txt} role{at}. I am a senior at UC Berkeley studying Data Science with a concentration in Applied Mathematics, and my resume is attached.",
     ]
     if used:
         lines.append(f"My experience with {_join(used)} matches what the role asks for.")

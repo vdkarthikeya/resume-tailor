@@ -57,7 +57,7 @@ These override any model suggestion from the prompts below.
 6. **Company language only when earned.** Use the job’s exact term when the Master Doc supports it. Never use a job term you did not earn.
 7. **Gaps stay gaps.** Unsupported requirements go in an honest mismatch list. Never keyword-stuff.
 8. **Evidence for rewrites.** Any new or rewritten bullet must be supportable by verbatim Master Doc quotes (same bar as Resume Tailor).
-9. **Layout.** One full page. Single column. Plain hyphen dates. Section order Education → Experience → Projects → Technical Skills. Degree line stays `B.A. in Data Science and Applied Mathematics`. Slot-only edits in LaTeX (never regenerate the `.tex` shell).
+9. **Layout.** One full page. Single column. Plain hyphen dates. Section order Education → Experience → Projects → Technical Skills. Degree line stays `B.A. in Data Science, Conc. in Applied Mathematics`. Slot-only edits in LaTeX (never regenerate the `.tex` shell).
 10. **Nothing you cannot defend** in a live conversation goes on the resume.
 11. **Must not read as reverse-engineered from the JD.** Use the job's terms in real context; do not mirror its priority list bullet by bullet. Ground claims with Master Doc specifics (scope, tools, team size, dates). Never alter a real number to make it look less round.
 12. **Right context before wording.** For each entry check team or solo, club or project or company, partner or employer, and current status. If unsure, check the project folder, Drive and repo, or ask. The user's newest statement wins and goes into `master_doc.md` first.

@@ -215,7 +215,7 @@ def test_base_rules(k, tmp_path):
     assert all(1 <= len(pb.bullets) <= T.MAX_PROJECT_BULLETS for pb in p.projects.projects)
     heads = [h for h in __import__("re").findall(r"\{((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* 20\d\d [-]+ [^}]*)\}", tex)]
     assert heads and all(" - " in h and "--" not in h for h in heads), heads
-    assert "B.A. in Data Science and Applied Mathematics" in tex and "PyTorch" in tex and "TensorFlow" not in tex.split("\\section{Technical Skills}")[1]
+    assert "B.A. in Data Science, Conc. in Applied Mathematics" in tex and "PyTorch" in tex and "TensorFlow" not in tex.split("\\section{Technical Skills}")[1]
     b = T.compile_tex(tex, tmp_path, "r")
     assert b.ok and b.pages == 1 and T.PAGE_BOTTOM_TARGET <= b.bottom <= T.PAGE_BOTTOM_MAX, (k, b.pages, b.bottom)
     text = "\n".join(pg.get_text() for pg in pymupdf.open(b.pdf))
